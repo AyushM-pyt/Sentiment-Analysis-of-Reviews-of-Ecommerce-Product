@@ -1,0 +1,11 @@
+requests
+pandas
+numpy
+scikit-learn
+textBlob
+selenium
+webdriver-manager
+nltk
+beautifulsoup4 
+lxml
+matplotlib
