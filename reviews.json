@@ -2058,5 +2058,45 @@
     "verified_purchase": true,
     "helpful_votes": "1",
     "platform": "Flipkart"
+  },
+  {
+    "reviewer": "Barlin Wangkhem",
+    "rating": "3 out of 5",
+    "title": "Does the job",
+    "review_text": "I like the quality but front camara is not too good if you like selfie dont buy this",
+    "date": "15 days ago",
+    "verified_purchase": true,
+    "helpful_votes": "2",
+    "platform": "Flipkart"
+  },
+  {
+    "reviewer": "sumit kumar",
+    "rating": "5 out of 5",
+    "title": "Highly recommended",
+    "review_text": "Very good phone. The quality of the camera and display is very good.",
+    "date": "12 days ago",
+    "verified_purchase": true,
+    "helpful_votes": "0",
+    "platform": "Flipkart"
+  },
+  {
+    "reviewer": "जय श्री राम राधे- राधे",
+    "rating": "5 out of 5",
+    "title": "Worth every penny",
+    "review_text": "Outstanding",
+    "date": "19 days ago",
+    "verified_purchase": true,
+    "helpful_votes": "1",
+    "platform": "Flipkart"
+  },
+  {
+    "reviewer": "VINAYAK SAH",
+    "rating": "5 out of 5",
+    "title": "Mind-blowing purchase",
+    "review_text": "Best Smartphone Under 40k my ratings according to all things\nBattery - 3/5 🔋\nCamera in Daylight - 5/5 📷\nCamera in low light - 4/5 📷\nPerformance in Normal use - 5/5 🚀\nPerformance in heavy use - 4/5 🔝\nDesign and Build Quality - 5/5 🔝\nIn Hand Feel - 10/10 🥰\nOverall great package in it is samsung s series' smartphone so no doubt everything is great 🔥🔥",
+    "date": "23 days ago",
+    "verified_purchase": true,
+    "helpful_votes": "1",
+    "platform": "Flipkart"
   }
 ]
