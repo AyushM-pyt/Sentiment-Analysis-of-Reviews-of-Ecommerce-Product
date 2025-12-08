@@ -107,7 +107,7 @@ def scrape_flipkart_reviews(url, max_reviews=100):
     driver = setup_browser(headless=False)  # Visible first
     all_reviews = []
     base_url = url.split('&page=')[0] if '&page=' in url else url  # Clean base
-    page_num = 20
+    page_num = 30
     seen_reviews = set()  # Dedupe by (title + date)
     
     try:
@@ -136,7 +136,7 @@ def scrape_flipkart_reviews(url, max_reviews=100):
             
             # Pagination: Manual URL build (avoids loop bug)
             page_num += 1
-            if page_num > 50:  # Safety
+            if page_num > 150:  # Safety
                 break
         
     except Exception as e:
@@ -152,7 +152,7 @@ if __name__ == "__main__":
     flipkart_url = "https://www.flipkart.com/samsung-galaxy-s24-fe-5g-mint-128-gb/product-reviews/itme960199e26f23?pid=MOBH4ZG3TSXHKXH2&lid=LSTMOBH4ZG3TSXHKXH2BH0BQS&marketplace=FLIPKART&page=1"
 
     print("🚀 Scraping Flipkart reviews...")
-    new_reviews = scrape_flipkart_reviews(flipkart_url, max_reviews=100)  # Fresh batch
+    new_reviews = scrape_flipkart_reviews(flipkart_url, max_reviews=200)  # Fresh batch
     
     filename = "reviews.json"
     
