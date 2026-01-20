@@ -1,0 +1,5782 @@
+[
+    {
+        "review_no": 1,
+        "text": "super nice camera battery performance good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 320,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 2,
+        "text": "perfect product filter pic excellent processor camera battery backup everything",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 655,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 3,
+        "text": "terrific excellent camera exceptional performance feature attached photo taken sfe con battery performance",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 152,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 4,
+        "text": "wow best product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1157,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 5,
+        "text": "highly recommended loving phone day since got device lot explore good videography photography phone budget",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 933,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 6,
+        "text": "worth every penny display good one main highlight phone camera video quality superior quality price many people believe latest update one ui phone heating issue camera downgrade completely wrong camera better zoom quality update lowlight performance superior aiso video quality heat slightly much come standard light performance optionjust put light save",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 257,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 7,
+        "text": "terrific purchase excellent camera quality awesome display super sound premium look decent battery disappointed buy think better iphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 503,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 8,
+        "text": "mindblowing purchase nice worth buy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 109,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 9,
+        "text": "classy product good camera quality superb gaming performance excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1104,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 10,
+        "text": "fabulous amazing camera",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 131,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 11,
+        "text": "great phone little overpriced great phone little bit expensive price month better phone ever price segment go buy early last phone almost dead great camera night photography main camera flagship grade battery last max one half day hr screen time good speaker display also best part year o support",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 747,
+        "days_ago": 330,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 12,
+        "text": "valueformoney nice phone camera also good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 84,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 13,
+        "text": "great product best flagship phone display camera battery performance design overall phone smooth use camera excellent battery last full day user beast performance regret switching iphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 231,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 14,
+        "text": "terrific purchase phone premium clean simple look mild heating issue initially startup doesnt heat much battery okay compared flagship phone screen bit huge doesnt fit well palm camera amazing top notch",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 10,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 15,
+        "text": "worth money camera battery display performance camera night mode day mode video stabilizer video quality ai future galaxy ai",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 156,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 16,
+        "text": "nice product overall mobile amazing camera performance display topnotch concern battery quite small battery life",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 39,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 17,
+        "text": "perfect product sale price nowmay really great deal pro super smooth ui especially one ui although exynos processor flagship exynos processor slight underclock definitely handle gaming competitive serious gaming price range really great reliable camera super good build quality price excellent display one ui customisation feature series con sl",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 127,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 18,
+        "text": "good choice video quality improved camera nice heating outside quickly cool battery backup according mah multi tasking like butter ui experience like professional software using design totally feeling like flagship mobile people ask mobile mobile ui multi tasking camera obviously ai",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 78,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 19,
+        "text": "valueformoney slightly overpriced overall good phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 106,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 20,
+        "text": "worth every penny nice phone good camera balance processor nice display camera sample bellow",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 9,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 21,
+        "text": "classy product bast phone ever",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 18,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 22,
+        "text": "excellent good phone mobile get little warmer charging camer good portrait shot good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 132,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 23,
+        "text": "worth every penny im extremely happy samsung sfe phone ive using im thoroughly satisfied issue whatsoever work perfectly fine performance camera battery life topnotch id definitely recommend anyone looking reliable phone five star",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 39,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 24,
+        "text": "must buy used day camera good expected battery coming full day mobile data also overall worth k",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 56,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 25,
+        "text": "must buy phone good function dont work properly may dont know use first smart phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 50,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 26,
+        "text": "really nice nice product pro updating ui nice camera many feature moderate battery give backup upto hour",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 40,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 27,
+        "text": "terrific first preview first day arrival initially look performance excellent design feel premium love graphite color",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 139,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 28,
+        "text": "worth every penny main issue mobile nothing best phone k buy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 72,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 29,
+        "text": "wonderful loved",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 97,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 30,
+        "text": "classy product love taking video photo price range cant find anything better",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 31,
+        "text": "mindblowing purchase awesome fe need compromise battery drain",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 12,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 32,
+        "text": "super best experience night mode good click photo shoot k recording awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 73,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 33,
+        "text": "wonderful best phone fifty thousand overall good phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 80,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 34,
+        "text": "highly recommended using day mobile overall good camara battery display good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 27,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 35,
+        "text": "wonderful wonderful display camera amazing day night condition good speak lot customization feature phone heating problem play bgmi phone fill little warm hour charge hr minute",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 101,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 36,
+        "text": "must buy great screen size stable processor battery back awesome heating issue great speaker ai generative editing quite fun play clicking image best one replaces object quite easily eg click pic hand front half face remove hand reconstruct face exactly good purchase flip kart sale exchange pixel got k thanks flipkart",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 29,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 37,
+        "text": "super nice phone beter iphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 61,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 38,
+        "text": "brilliant fe offer smooth display capable performance price inheriting flagship feature however make compromise build charging speed compared main series",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 58,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 39,
+        "text": "simply awesome great camera phone battery last day easily normal usage feel little bulky hand large display phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 43,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 40,
+        "text": "simply awesome suitable moderate use case minor heating observed multitasking effectively managed device cooling system camera excellent design excellent performance strong recommended trust samsung",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 14,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 41,
+        "text": "wow good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 14,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 42,
+        "text": "good choice excellent mobile night camera performance beautiful",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 19,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 43,
+        "text": "excellent camera superb",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 16,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 44,
+        "text": "worth every penny best phone k good enough battery display outstanding performance ultra smooth play bgmi highest setting even little lagging heating",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 10,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 45,
+        "text": "mindblowing purchase super phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 21,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 46,
+        "text": "wonderful perfect phone got lowest price th jan best value money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 13,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 47,
+        "text": "awesome terrific",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 342,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 48,
+        "text": "simply awesome camera great day light okish night colour accuracy decrease night front camera colour accuracy good battery last hr smoothly moderate usage phone heating issue performance display design good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 41,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 49,
+        "text": "worth every penny device offer premium aesthetic boast highperforming camera system",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 15,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 50,
+        "text": "highly recommended overall super mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 15,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 51,
+        "text": "really nice everything awesome expect battery drain fast need charge twice day",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 12,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 52,
+        "text": "worth money phone give premium feel little bulky otherwise issue",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 12,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 53,
+        "text": "pretty good camera performance battery display overall good value money portrait mode nice",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 17,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 54,
+        "text": "wow overall cell phone gud camera quality gud display gud performance smoothly one thing heating isse dont know reason",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 9,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 55,
+        "text": "awesome best phone looking photography videography camera lot amazing feature cant explain bit one word supb phonethank samsung",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 13,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 56,
+        "text": "really nice good smartphone loved",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 57,
+        "text": "delightful phone good overuse cheating issue seen high end gaming dont play game bought device somehow old phone mi hypercharge display vivid phone screen quality good fe camera comparison many company good camera option price range dont like chinese phone wanted phone record audio call without announcement overall good quality phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 58,
+        "text": "good buy phone phone activated month buy possible seal box phone activate",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 59,
+        "text": "brilliant good mobile camera good processor good heating lag like exynos processor battery bit concern heavy user like",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 60,
+        "text": "super better iphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 61,
+        "text": "great product camera performance battery display con didnt provided charger box",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 62,
+        "text": "awesome price segment camera awesome battery ok ok display quality top notch sound quality good design flagship level feel",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 30,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 63,
+        "text": "fair phone heat using camera didnt expect samsung",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 64,
+        "text": "okay mobile heating battery good camera processing good overall mobile good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 65,
+        "text": "great product velue money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 12,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 66,
+        "text": "fair heating issue whenever heating start lagging slightly",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 25,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 67,
+        "text": "worth money display brightness medium add good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 15,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 68,
+        "text": "good quality product overall good camera phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 7,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 69,
+        "text": "excellent dengres phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 70,
+        "text": "super great phone great camera",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 71,
+        "text": "awesome one best phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 72,
+        "text": "perfect product absolutely loving samsung phone camera excellent taking fantastic photo display stunning vibrant clear performance super smooth daily task gaming battery life solid easily lasting day plus design feel premium look great highly recommend",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 73,
+        "text": "worth every penny excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 74,
+        "text": "highly recommended used apple iphone apps available android battery backup much better apple charging timing also good camera photo good video recording good comparison iphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 97,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 75,
+        "text": "classy product good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 18,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 76,
+        "text": "good choice tbh youre reading would like tell u device masterpiece camera youre buying camera u go good device taking good pic skill youre bad matter device youre gon na use u cant take good pic battery okok tbh im heavy user time need charge device performance good performance youre heavy gamer build",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 77,
+        "text": "must buy k good phone best review day performanceexynos e capable processor nice get performance near sanpdragon gen network connectivity good sometimes switch g im gamer yes heavy use gamer battery good charging always get hr sot moderate use camerain segment camera",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 78,
+        "text": "classy product fe best phone thousand camera superb top notch speaker sound quality good battery improved used g earlier thats think giving less overall good phone heating issue found even updating one ui great phone loved",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 79,
+        "text": "perfect product phone look really sleek design definitely headturner samsung camera absolutely good battery life pretty average got reasonable rate",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 80,
+        "text": "valueformoney reviewing using month design look best business camera good performance battery backup good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 6,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 81,
+        "text": "excellent super phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 6,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 82,
+        "text": "wonderful really great",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 11,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 83,
+        "text": "mindblowing purchase value money best display best ui best camera battery ok feature fab design ok seems like series samsung mobile series series separate fan base samsung market pick series mobile look like series one diff design",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 7,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 84,
+        "text": "good choice best phone segment dont trust youtuber battery life performance good value money",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 85,
+        "text": "delightful heat alot rest everything great",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 86,
+        "text": "wonderful phone overall good whenever start phone first time check imei device age show point hurt",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 87,
+        "text": "must buy fantastic phone mohammadikrar",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 88,
+        "text": "brilliant best camera smartphone ever used use gb vairenet less space gb vairent enough video photography",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 89,
+        "text": "terrific nice performance phone used since day work smooth",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 90,
+        "text": "perfect product fe edition samsung always best youre looking budget friendly option flagship capability along long term support definitely go samsung fe",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 91,
+        "text": "worth money samsung galaxy fe offer vibrant hz amoled display versatile mp ols camera exynos e chip handle daily task smoothly galaxy al feature adding value battery life decent though w charging average overall strong midrange contender excellent software support",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 92,
+        "text": "super good experience sfe go",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 93,
+        "text": "mindblowing purchase anyone want buy phone recommend go without hesitation perform expectation camera setup outstanding",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 94,
+        "text": "good camera display notch design proper flagship battery good drain heavily hr sot normal task charge time day charging also slow per competition heat little bit due presence exynos chip performance quite good best o ui support best ai market year long support slip lot hand gorilla glass victus wise use cover also leaf fingerprint",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 95,
+        "text": "valueformoney pro camera performance ui update fast charging enabled con charger included slight heating issue",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 96,
+        "text": "good mobile good calling system good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 20,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 97,
+        "text": "decent product heating problem",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 10,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 98,
+        "text": "excellent nice phone battery performance average camera performance average gaming decent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 9,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 99,
+        "text": "best market great wonderfull experience",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 9,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 100,
+        "text": "good choice good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 101,
+        "text": "good product excellent price range camera excellent expected battery drain little faster might due big display display excellent size large youre used compact mobile phone itll trouble performance excellent expected flipkart delivery also time going exchange old iphone flipkart people dont proper knowledge training specially iphone exchange spending day also able",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 10,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 102,
+        "text": "nice product overall good phone phone look good feel premium good design camera good im satisfied front camera mostly night front camera bad low light user interface good ai feature pretty good call voice sound good battery life normal much impressive decent",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 13,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 103,
+        "text": "great product thanks flipkart",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 17,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 104,
+        "text": "excellent amazing performance camera good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 105,
+        "text": "brilliant camera performance like dslr portrait mode supab",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 6,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 106,
+        "text": "good quality product flagship feel one ui made mobile got hanged initially setup modification made mobile smooth battery ok run day watching hour social medium camera also ok samsung camera commendable bad anyone graphic run smoothly option privious galaxy phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 107,
+        "text": "simply awesome bought bbd sale k best samsung phone price segment although battery downside managed adjusting performance profile doesnt affect gaming experience come exynose processor decent gaming editing disguise yeah know coz dad performance feel holding phone looking premium samsung series phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 108,
+        "text": "awesome camera take photo like iphone level best camera budget price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 109,
+        "text": "perfect product value money heating issue",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 110,
+        "text": "super using month good phone decent profomance good value many low light good day time super photo battery life expecting battery life hour sot charging speed slow display super",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 111,
+        "text": "job value money phone beast",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 112,
+        "text": "fabulous topnotch camera without filter editing raw pic clicked fe performance also good normal common usage display also good battery okay one charge per day required normal use like scrolling short reel app use overall experience nice especially camera didnt expect much output price range",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 113,
+        "text": "good ok mobile im light gamer im decide playing game mobile bcz batter manageable lvl low performance battery getting one day battery life im getting hr sot overall good range gpu core performance awesome mobile dont consider battery good mobile camera good range one best reason mobile flagship experience definitely good batt",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 114,
+        "text": "wow product nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 115,
+        "text": "good quality product experiencing difficulty overheating battery life could improved perfect",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 116,
+        "text": "excellent excellent everything except battery heating essue",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 117,
+        "text": "classy product good heating isu",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 118,
+        "text": "must buy processor fast camera next level best flagship lwvel smartphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 119,
+        "text": "highly recommended good p",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 120,
+        "text": "awesome nice photosmoon photo take full zoom mode",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 121,
+        "text": "simply awesome overall everything good good touch better working properly",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 122,
+        "text": "pretty good well fine moderate user camera fine nothing fancy starting fingerprint sensor bit headache initially wish ultrasonic battery okay barely give day moderate use",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 123,
+        "text": "highly recommended battery mah drain really fast may initial day using might get better usage",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 124,
+        "text": "nice product good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 125,
+        "text": "good dslr camera phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 126,
+        "text": "delightful actually doesnt work well battery drain quickly camera still display great design wise also good performance fine photo clicked daylight come nicebattery major issue",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 127,
+        "text": "brilliant best camera performance phone k user experience fantastic much satisfied value money phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 128,
+        "text": "classy product phone give almost lag bug free experience one ui animation great camera good consistent hdr build good victus glass heating issue",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 129,
+        "text": "terrific king brand samsung galaxy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 130,
+        "text": "excellent buy mobile ive seen many review say battery backup issue believe daily job battery backup completely ok gamer right phone user phone perfect camera awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 131,
+        "text": "brilliant simply clever smooth display smooth performance everything smooth",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 132,
+        "text": "terrific purchase best camara",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 133,
+        "text": "terrific purchase good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 134,
+        "text": "great product recently purchased samsung sfe one best flagship mobile purchase overall feel premium",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 135,
+        "text": "fabulous excellent product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 136,
+        "text": "super display design look battery performance overall good phone premium look awesome display lag free performance battery good one day heating issue ui update day used many review heating battery issue heating issue resolved ui update battery bad use easily one day phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 137,
+        "text": "brilliant galaxy one best mobile display clarity performance good seems heating problem continous usage",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 138,
+        "text": "brilliant good love price high",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 139,
+        "text": "nice photography good even pixel awesome old mobile performance good expected battery backup awesome display quality awesome go snapdragon processor like best",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 22,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 140,
+        "text": "nice design bulky look mobile handy slim",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 141,
+        "text": "good felt model quiet big bulky performance good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 142,
+        "text": "job heating beside camera time normal use",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 143,
+        "text": "good mobile good battery backup less",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 144,
+        "text": "good choice well camera good iphones give decent quality picture batttery drain fast heavy user planing buy go gb instead gb",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 6,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 145,
+        "text": "decent product camera quality average good performance battery drain fast",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 146,
+        "text": "fair using nothing switched fe say nothing o perform smooth however fe good display better camera ai feature nothing doesnt honest even get many ai feature samsung gon na use practically real life phone literally heavy big getting heat charging heavy work setting phone first time charging speed low heavy gaming user",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 147,
+        "text": "great product day use one ui battery backup improved heating issue solved camera mp main mp main ultrawide telephoto portrait night mode zooming video quality stabilization unbeatable price range performance dont play game k perfect camera daily us",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 148,
+        "text": "wonderful heating issue capturing photo video battery drain fast photography videography much slippery must use cover phone single hand u phone camera good low light camera quality degrade",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 149,
+        "text": "valueformoney best phone galaxy",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 150,
+        "text": "terrific purchase like samsung product thanks flipkart discounted price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 151,
+        "text": "wow premium feel mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 152,
+        "text": "perfect product price phaone awesome better vivo oppo",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 153,
+        "text": "best market one best phone time best budget great camera charging speed decent look awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 154,
+        "text": "terrific best phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 155,
+        "text": "awesome nice thank flipkart",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 156,
+        "text": "must buy loved",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 157,
+        "text": "awesome battery cameradisplay speak also good stylish design",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 158,
+        "text": "good quality product nice phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 159,
+        "text": "fabulous display camera outstanding performance",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 160,
+        "text": "fair working fine",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 9,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 161,
+        "text": "decent product pls dont buy dis phone dont go fake review heating issuesbattery draining update",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 39,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 162,
+        "text": "terrific sfe immesrive use month writing review camera best design slim awesome battery good holding dy phone completely beautiful tuff use best budget",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 8,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 163,
+        "text": "best market value money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 164,
+        "text": "decent product camera average people making hype decent camera best class telephoto camera capture soft picture x zoom outcome contain good detail",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 6,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 165,
+        "text": "job like quality front camara good like selfie dont buy",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 14,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 166,
+        "text": "decent product great camera mobile many customer praising camera section satisfied display good show picture fine",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 167,
+        "text": "fair problem g network time getting lte g",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 168,
+        "text": "perfect product genune product price range awesome afterlong time purcgage samsung phone camera batery performance display",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 169,
+        "text": "good quality product best budget phone issue sound loud",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 170,
+        "text": "simply awesome justified price range",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 171,
+        "text": "terrific phone ultimate best camera brand zero capability compete samsung",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 172,
+        "text": "simply awesome amazing display camera battery backup battery previous fe series become loveable android update",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 173,
+        "text": "best market awesome product definitely go say battery dy quickly gimmick work like normal android phone last day easily",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 174,
+        "text": "terrific purchase really good back samsung wonder left first place thing design look improved sure designer addition something",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 175,
+        "text": "mindblowing purchase excellent phone top notch display heating issueonly concern battery battery lasting hr moderate useneed charge twice day camera performance excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 176,
+        "text": "super great mobile phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 177,
+        "text": "great product camera good battery also giving good backup phone great value money phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 178,
+        "text": "terrific exllent camera nice pictre capture",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 179,
+        "text": "highly recommended excellent rounder mobile actual price k gb variant k gb variant bought k gb variant amused performance good battery life excellent performance superb display fabulous camera",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 180,
+        "text": "great product good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 181,
+        "text": "wow camera awesome battery backup quite low",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 182,
+        "text": "must buy really good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 183,
+        "text": "wonderful excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 184,
+        "text": "highly recommended good phone quality camera display good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 185,
+        "text": "classy product super",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 186,
+        "text": "worth every penny best phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 187,
+        "text": "must buy camera good even macro lens good job battery average need charged atleast twice day based usage design awesome performace also decent good normal use light gamingoverall product value money k",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 188,
+        "text": "terrific purchase nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 189,
+        "text": "great product overall",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 190,
+        "text": "perfect product best phone worth totally",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 191,
+        "text": "excellent overall good phone must suggest buy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 192,
+        "text": "fabulous great",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 193,
+        "text": "must buy using since release really happy performance feature moment received phone held hand realised made good decision simply marvellous",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 194,
+        "text": "awesome pro steal deal k metal body good camera full ai feature latest android o con bulky heavy thick battery could bit better performance processor need improvement",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 195,
+        "text": "simply awesome camera top everthing best price range one problem faced heavy phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 196,
+        "text": "best market size big design might better expected",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 197,
+        "text": "highly recommended excellent phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 198,
+        "text": "worth every penny outstanding",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 199,
+        "text": "worth every penny nice camera",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 200,
+        "text": "perfect product sfe also think sfe better cmaer",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 201,
+        "text": "mindblowing purchase best smartphone k rating according thing battery camera daylight camera low light performance normal use performance heavy use design build quality hand feel overall great package samsung series smartphone doubt everything great",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 202,
+        "text": "classy product best camera price range go asap",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 203,
+        "text": "awesome review day k best segment overall every department yes heating issue device using camera come strong built quality built camera performance battery",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 204,
+        "text": "pretty good great battery performance",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 205,
+        "text": "good review using month design good slightly heavy thick camera okay network signal standard g smartphones show g impacting internet speed display good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 206,
+        "text": "must buy best phone many feature love phone performance battery good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 207,
+        "text": "job like quality front camara good like selfie dont buy",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 208,
+        "text": "highly recommended good phone quality camera display good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 209,
+        "text": "worth every penny outstanding",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 19,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 210,
+        "text": "mindblowing purchase best smartphone k rating according thing battery camera daylight camera low light performance normal use performance heavy use design build quality hand feel overall great package samsung series smartphone doubt everything great",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 211,
+        "text": "delightful got bbd sale axis credit card update phone due green line issue battery performance set backup hour medium use portrait photo also portrait video camera good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 212,
+        "text": "nice product night photography good battery backup decent",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 213,
+        "text": "really nice battery problem overall phone amazing",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 214,
+        "text": "really nice little bit battery issue otherwise awesome phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 215,
+        "text": "brilliant best camera quality best software",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 216,
+        "text": "terrific purchase excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 217,
+        "text": "really nice verry nice mobile ai system beat mobile",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 218,
+        "text": "wonderful best performance",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 219,
+        "text": "awesome im happy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 220,
+        "text": "worth every penny ive using samsung galaxy fe month amazing phone performance super smooth daily task even demanding game camera quality excellent particularly good lighting condition",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 221,
+        "text": "good cheapest flagship premium handset battery drain fast finger screen touch fast responding sensible else everything good great",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 222,
+        "text": "nice product everything ok battery backup less normal phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 223,
+        "text": "go bestselling smartphone insane purchase go love display quality inhand feel",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 224,
+        "text": "best market exynos e processor doin well",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 225,
+        "text": "pretty good great product thanks",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 226,
+        "text": "terrific camera quality best",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 227,
+        "text": "okay two major issue one battery another network plus wifi connectivity",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 228,
+        "text": "simply awesome nice phone good camer",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 229,
+        "text": "worth money good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 230,
+        "text": "great product amazing product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 231,
+        "text": "mindblowing purchase really loved phone display performance design camara top form side",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 232,
+        "text": "best market awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 233,
+        "text": "valueformoney product bulky lot weight apart good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 234,
+        "text": "perfect product nice phone great sound quality",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 235,
+        "text": "utterly disappointed heating problem",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 236,
+        "text": "must buy excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 237,
+        "text": "good choice phone good drawback battery performance device work smoothly",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 238,
+        "text": "simply awesome amazing phone loved better iphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 239,
+        "text": "nice product samsung need increase battery power",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 240,
+        "text": "fabulous wow nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 241,
+        "text": "great product everything enough im satisfi",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 242,
+        "text": "wow phone good overall regular usage start karte phone todha heat hua normal confirm friend bought model",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 243,
+        "text": "pretty good heating issue device phone good every aspect",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 244,
+        "text": "highly recommended superb dont think extra ultimate experience flagship smartphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 245,
+        "text": "brilliant amazing mobile got delivery day camera display top notch battery would better worth price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 246,
+        "text": "best market nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 247,
+        "text": "worth money product good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 248,
+        "text": "excellent nice bro",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 249,
+        "text": "classy product nice product price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 250,
+        "text": "good choice battery backup good performance super artificial intelligence also good year update also useful user adapter giving box except good phone regular usage",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 251,
+        "text": "mindblowing purchase excellent camera clarity",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 252,
+        "text": "best market value money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 253,
+        "text": "fabulous cool",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 254,
+        "text": "wonderful nice",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 255,
+        "text": "great product nice phone battery backup decent specially compared sfe",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 256,
+        "text": "highly recommended one best tech smart phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 257,
+        "text": "pretty good nice mobile like camera display design also battery lot people said review battery good enough drain fast personal use didnt experience problem battery enough one day small problem mobile time price performance provide u decent time feel delay gaming otherwise excellent mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 258,
+        "text": "fabulous amazing camera good display",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 259,
+        "text": "wow phone purchased k worth buying phone performance get high performance phone budget looking play game device u looking camera phone io best choice could ever make",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 260,
+        "text": "slightly disappointed jio sim support sim slot day use",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 261,
+        "text": "nice product everything perfectlittle bit concern regarding batteryit capacitythough ok",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 262,
+        "text": "delightful best phone k battery great phone heat even without playing game manageable go know use liked",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 263,
+        "text": "great product good buy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 264,
+        "text": "wonderful nice phone best camara best display mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 265,
+        "text": "good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 266,
+        "text": "good quality product using phone since week camera capture",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 267,
+        "text": "wow really good expected",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 268,
+        "text": "fabulous super mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 269,
+        "text": "mindblowing purchase good phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 270,
+        "text": "fair two month use issue finger print slow heating issue big problem",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 7,
+        "days_ago": 270,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 271,
+        "text": "really nice worth k battery average",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 272,
+        "text": "good feel like premium mobile first time samsung user go k worth",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 273,
+        "text": "fabulous awasome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 274,
+        "text": "must buy fully satisfied price reduced",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 275,
+        "text": "job best mobile phone camera display performance",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 276,
+        "text": "perfect product value money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 240,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 277,
+        "text": "good choice good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 278,
+        "text": "terrible product good avreg",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 9,
+        "days_ago": 300,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 279,
+        "text": "good high heating issue phone even normal use",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 280,
+        "text": "good negative heating issue battery drain fastly positive average camera performance ok good display",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 281,
+        "text": "fair good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 282,
+        "text": "job poor face detection take second recognize face month use slide back feature malfunction intermittently",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 283,
+        "text": "nice battery charge drain fast",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 284,
+        "text": "fair camera displaybattery performance good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 285,
+        "text": "nice phone weight much according bettray nd network problem think becoz ply game game ping high",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 286,
+        "text": "bad quality phone lightly heating issue",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 287,
+        "text": "okay iys truly excellent phone",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 60,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 288,
+        "text": "decent product phone bit heavy compared battery display good build quality also good charger slow would better fast charger",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 289,
+        "text": "okay network issue",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 290,
+        "text": "decent product hitig problem",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 291,
+        "text": "nice good still heating issue even heavy task",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 292,
+        "text": "fair battery tappa ee phone rounder",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 293,
+        "text": "nice heat issue battery",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 294,
+        "text": "okay internet speed good fast charging support hitting issue phone gameing phone",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 295,
+        "text": "decent product battery drain",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 180,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 296,
+        "text": "good everything u good heating issue",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 210,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 297,
+        "text": "moderate phone already activated",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 7,
+        "days_ago": 90,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 298,
+        "text": "good quality product product good performing well weight phone heavy battery capacity upto mah",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 299,
+        "text": "good quality product overally good camera nt upto mark nithing phone recent vivo phone better think nt satisfactory camera result",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 120,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 300,
+        "text": "job selfie camera good display touch smooth please dont buy price regret buying mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 150,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 301,
+        "text": "brilliant fingerprint placement sideexcept everything perfect",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 302,
+        "text": "super crazy phone price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 303,
+        "text": "excellent liked mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 304,
+        "text": "good quality product nice camera",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 305,
+        "text": "wow best deal",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 306,
+        "text": "perfect product nice product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 307,
+        "text": "good choice good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 308,
+        "text": "simply awesome amazing phone iphone quality",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 309,
+        "text": "wonderful really amazing product camera good think really increase quality update performance peak didnt expect much",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": null,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 310,
+        "text": "simply awesome great",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 311,
+        "text": "wow samsung",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 312,
+        "text": "perfect product good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 313,
+        "text": "worth every penny nice quality product mint colour attractive one day review camera quality performance design building quality battery charging seed",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 314,
+        "text": "awesome awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 315,
+        "text": "must buy osm",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 316,
+        "text": "best market great phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 317,
+        "text": "nice good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 318,
+        "text": "delightful good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 319,
+        "text": "good overall good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 320,
+        "text": "worthless using day wanted say display good get amoled feeling feel tft display",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 1,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 321,
+        "text": "awesome camera good battery drain fast",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 322,
+        "text": "terrific purchase best phone personal use",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 323,
+        "text": "highly recommended good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 324,
+        "text": "unsatisfactory facing network issue",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 325,
+        "text": "fabulous phone seriously awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 326,
+        "text": "valueformoney overall good experience con battery",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 327,
+        "text": "must buy awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 328,
+        "text": "pretty good nice",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 329,
+        "text": "wonderful good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 2,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 330,
+        "text": "simply awesome good photo premium design good screen smart ai device battery good using eco mood battery saver mode",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 331,
+        "text": "great product best mobile k good low light photography",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 332,
+        "text": "absolute rubbish worst product service flipkart dont purchase anything flipkart",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 333,
+        "text": "wow good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 334,
+        "text": "decent product best night mode worth money",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 335,
+        "text": "fabulous fantastic phon",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 336,
+        "text": "terrific excellent mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 337,
+        "text": "best market nice phone price range samsung premium phone k compromise battery go",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 338,
+        "text": "must buy nice experience purchase previously using samsung galaxy g really feel happy purchasing camera improvement visible speaker also loud video quality improved also notice photography skill improve get definitely go new smartphone battery part fully satisfied",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 3,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 339,
+        "text": "highly recommended display good battery good camera super good picture quality",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 340,
+        "text": "pretty good nice product",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 341,
+        "text": "terrific excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 342,
+        "text": "really nice ok",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 343,
+        "text": "awesome awesome feature",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 344,
+        "text": "fabulous worried battery performance good person want best camera definitely go",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 345,
+        "text": "best market best samsung ui perfomence good camera awsm best part video quality disply good looking feel primium",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 346,
+        "text": "excellent writing review month use terrific samsung nailed exynos time see gamer phone strictly phone much optimized photo video ois samsung barely company sfe never disappoint performance battery improved point think anyone issue using phone camera performance battery",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 347,
+        "text": "perfect product overall good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 348,
+        "text": "recommended overall useless betrayed flipkart gemini",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 4,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 349,
+        "text": "horrible dont buy phone becouse size make discomfort every time use hold min two hand required using mobile buying go showroom check size",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 350,
+        "text": "fabulous super",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 351,
+        "text": "brilliant nice product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 352,
+        "text": "good heating battery drain problem",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 353,
+        "text": "good battery backup poor heapy buy high cost product",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 354,
+        "text": "delightful product nicei like feature mobilebut bezel size camera maodule slightly big",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 355,
+        "text": "classy product heating problem perfect non gamer like",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 5,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 356,
+        "text": "job touch screen slow",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 357,
+        "text": "really nice good phone camera decent",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 358,
+        "text": "wow bought instead fe price much display bezzles bigger phone processor good exynos e antutu score lakh camera quite good battery mah ok ok weight gm dosnt feel much build quality good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 359,
+        "text": "mindblowing purchase awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 360,
+        "text": "excellent east west samsung best",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 361,
+        "text": "super super",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 362,
+        "text": "worth every penny bestie",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 363,
+        "text": "moderate mobile start hanging",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 364,
+        "text": "best market nyc phon",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 365,
+        "text": "fabulous safe good q",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 366,
+        "text": "useless product battery draining fast need charge twice day otherwise good main battery issue bad experience battery",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 367,
+        "text": "highly recommended good pro",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 6,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 368,
+        "text": "worth money nice looking pho",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 369,
+        "text": "good ok",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 370,
+        "text": "wonderful good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 371,
+        "text": "terrific love",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 372,
+        "text": "brilliant truly amazing product respect price take big billion day really enjoying itbest picture quality price range",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 373,
+        "text": "poor good",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 374,
+        "text": "terrific purchase overall",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 375,
+        "text": "worth every penny gifted brother loved",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 376,
+        "text": "classy product super",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 377,
+        "text": "mindblowing purchase value money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 7,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 378,
+        "text": "wonderful everything great except tye battery backup depends usage",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 379,
+        "text": "really nice camera quality awesome phone heat charging decent battery overall steal deal k range",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 380,
+        "text": "wow camera quality wow",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 381,
+        "text": "brilliant best samsung one ui samsung wallet pas better option phone price range software buttery smooth lot customizations hand feel premium long time bought samsung mobile improved lot anyone looking better safety along n latest android experience long term software update choose phone con charger buy one r separate also buy case glass back",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 382,
+        "text": "terrific purchase best mobile price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 383,
+        "text": "excellent excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 384,
+        "text": "great product working good week used orginal samsung fe orginal orginal box year warranty check samsung warranty page help imei number buy seller samsung seller delaer flikart btpld samsung online market place seller thanks flikart offer",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 385,
+        "text": "classy product awsome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 8,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 386,
+        "text": "wonderful good camera",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 387,
+        "text": "terrible product bed",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 388,
+        "text": "delightful nice",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 389,
+        "text": "terrific camera performance next level sfe little disappointed battery phone overall good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 390,
+        "text": "good choice camera quality awesome",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 391,
+        "text": "awesome camera good battery drain quickly",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 392,
+        "text": "really nice budget fone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 393,
+        "text": "nice good charging capacity sufficient chat",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 394,
+        "text": "excellent best camera best performance budget friendly femy opinion best flagship smartphone budget price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 395,
+        "text": "wow best mob",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 396,
+        "text": "good quality product overall nice phone price segment want nice camera music go",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 397,
+        "text": "must buy excellent phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 9,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 398,
+        "text": "good choice nice",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 399,
+        "text": "brilliant best phone praice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 400,
+        "text": "terrific purchase samsung fe great phone overall battery capacity smaller side",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 401,
+        "text": "good bad",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 402,
+        "text": "classy product good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 403,
+        "text": "must buy good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 404,
+        "text": "mindblowing purchase good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 405,
+        "text": "simply awesome good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 406,
+        "text": "fabulous good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 407,
+        "text": "wow good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 408,
+        "text": "excellent good prodoct",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 409,
+        "text": "best market best hai bhai range",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 410,
+        "text": "worth every penny phone vest achha experience raha",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 411,
+        "text": "wonderful sup",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 412,
+        "text": "worth money nice produ",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 10,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 413,
+        "text": "bad quality battery drain mobile heating isuse",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 414,
+        "text": "awesome value money best smart phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 415,
+        "text": "utterly disappointed worst experience ever",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 416,
+        "text": "perfect product nice mobile",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 417,
+        "text": "valueformoney best camera performance",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 418,
+        "text": "brilliant best phone k camera quality good phone best k",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 419,
+        "text": "excellent go",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 420,
+        "text": "poor defective piece call cutting intermittent",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 11,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 421,
+        "text": "bad quality mobile heating issue",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 422,
+        "text": "delightful probably available distance",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 423,
+        "text": "pretty good amazing",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 12,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 424,
+        "text": "good absolutely rocking price",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 425,
+        "text": "mindblowing purchase exllent smartphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 426,
+        "text": "classy product nice phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 427,
+        "text": "must buy good quality photo",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 428,
+        "text": "brilliant best phone life excellent looksperformancebattery camerascreensound",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 13,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 429,
+        "text": "terrific im using last day smooth camer qality ok battry ok full",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 14,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 430,
+        "text": "super rounder phone recommended heavy gamer best phone ever life",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 14,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 431,
+        "text": "classy product good happened",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 14,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 432,
+        "text": "wonderful nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 14,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 433,
+        "text": "highly recommended best camer price better iphone loved",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 434,
+        "text": "excellent liked much must buy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 435,
+        "text": "worth every penny nice product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 436,
+        "text": "fabulous great software experience versatile camera price segment",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 437,
+        "text": "best market best",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 438,
+        "text": "slightly disappointed take samsung galaxy fe mobile mobile network problem taking mobile month experiencing problem",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 15,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 439,
+        "text": "wonderful good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 440,
+        "text": "terrific purchase excellent product budget friendly nice performance flatship model",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 441,
+        "text": "worthless wrost product",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 442,
+        "text": "must buy good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 443,
+        "text": "good design colour best battery backup good overall good phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 444,
+        "text": "perfect product good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 445,
+        "text": "nice product quite good phone budget",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 446,
+        "text": "poor doesnt properly detect finger devastating im struggling daily",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 16,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 447,
+        "text": "wow good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 448,
+        "text": "worst experience ever touch working properly",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 449,
+        "text": "good choice nice",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 450,
+        "text": "good quality product concern rapid battery depletion experienced bgmi gameplay otherwise functionality optimal flipkarts delivery facility cant deliver day mention",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 451,
+        "text": "must buy good mobile nice camera",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 452,
+        "text": "great product camera best",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 453,
+        "text": "good firstly worried buying phone online however phone really good smooth handling experience ai feature update perfect",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 454,
+        "text": "super nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 455,
+        "text": "slightly disappointed bad product cheap camera output heavy weight device spend k get charger",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 456,
+        "text": "recommended within day phone gave terrible experiencethe phone become unreposnsive screen freeze frutrating becomes unresposive mny time restart dosent work properly",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 457,
+        "text": "classy product nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 17,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 458,
+        "text": "great product nice pic",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 459,
+        "text": "wonderful awesome product wife samsung fan like much product display camera o honest opinion android sector one best one best o interface performance battery moderate use hr overall used unit last month much good everything",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 460,
+        "text": "good good product price",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 461,
+        "text": "good choice good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 462,
+        "text": "simply awesome supar",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 18,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 463,
+        "text": "awesome definitely value money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 19,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 464,
+        "text": "fabulous awesome smartphone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 465,
+        "text": "classy product absolute mobile phone samsung camera magic camera",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 466,
+        "text": "simply awesome excellent product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 467,
+        "text": "fair good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 468,
+        "text": "nice product pro premium design excellent display strong performance good camera quality con battery backup average charging speed slow",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 469,
+        "text": "excellent good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 470,
+        "text": "mindblowing purchase good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 20,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 471,
+        "text": "terrific awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 472,
+        "text": "fabulous best phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 473,
+        "text": "fair ok ok",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 474,
+        "text": "terrific purchase camara totally worth value",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 475,
+        "text": "wonderful nice phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 476,
+        "text": "delightful except batter backup bezel good phone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 477,
+        "text": "good battery dead yr",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 478,
+        "text": "best market camera quality",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 479,
+        "text": "brilliant mom soo happy phone like",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 480,
+        "text": "job camera quality batter",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 481,
+        "text": "simply awesome worth",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 21,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 482,
+        "text": "worth every penny best mobile price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 483,
+        "text": "horrible one month use battery drain fast",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 4,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 484,
+        "text": "delightful nice smartphone value money",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 485,
+        "text": "good choice nice camera",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 486,
+        "text": "could way better worst ever phone brought dont buy instead go vivo v series everything better regret buying",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 487,
+        "text": "valueformoney good deal price segment",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 488,
+        "text": "awesome nic",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 489,
+        "text": "good heat sometimes",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 490,
+        "text": "highly recommended time word product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 491,
+        "text": "classy product good price super camera clarity performance",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 492,
+        "text": "fabulous awesome mobile dought",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 493,
+        "text": "wow good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 494,
+        "text": "worst experience ever almost day experience im rating please dont buy mobile",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 22,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 495,
+        "text": "useless product heating iss",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 496,
+        "text": "great product thanks samsung",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 497,
+        "text": "good g network connectivity good phone overall experience good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 498,
+        "text": "brilliant awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 499,
+        "text": "terrific excellent smart phone love camera picture quality superb good battery backup",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 500,
+        "text": "super top notch performance camera display battery one day usage photo video quality magnificent buying one month writing review ai feature excellentsound quality outstanding",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 501,
+        "text": "must buy using month satisfied overall",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 502,
+        "text": "worth money osm",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 503,
+        "text": "excellent simply awesome product camera top notch",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 504,
+        "text": "wow sfe awesome phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 505,
+        "text": "nice product camera awesome",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 506,
+        "text": "nice im fully disappointed display good",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 507,
+        "text": "fabulous nice pho",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 23,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 508,
+        "text": "good niceeeeee good product",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 509,
+        "text": "wonderful good excellent extraordinary every word little compare performance every field like camera battery",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 510,
+        "text": "brilliant good product price little bit high",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 511,
+        "text": "simply awesome good phone price range",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 512,
+        "text": "excellent amazing",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 513,
+        "text": "terrific purchase love performance camera device",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 514,
+        "text": "good choice amazing experience galaxy sfe",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 515,
+        "text": "fabulous good phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 516,
+        "text": "great product good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 517,
+        "text": "valueformoney nice camera quality",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 518,
+        "text": "worth every penny love nice samsung phone price",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 519,
+        "text": "super nice",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 24,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 520,
+        "text": "terrific purchase osm mob",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 521,
+        "text": "good choice phone great heating issue long usage",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 522,
+        "text": "best market nice product camera awasome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 523,
+        "text": "must buy good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 524,
+        "text": "bad quality screen touch proper working",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 525,
+        "text": "excellent hi good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 526,
+        "text": "delightful good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 527,
+        "text": "fabulous good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 528,
+        "text": "brilliant nice product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 529,
+        "text": "good good phone battery poor phone heat excessively also lag use reboot bazzels thick phone heavy weight use",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 530,
+        "text": "nice product good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 531,
+        "text": "unsatisfactory heating issue",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 532,
+        "text": "perfect product value",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 533,
+        "text": "good quality product better iphone",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 25,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 534,
+        "text": "good quality product camera quality great performance best value money phone ever bought",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 535,
+        "text": "worth every penny good product",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 536,
+        "text": "terrific excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 537,
+        "text": "absolute rubbish green line sfe samsung worst display never gon na buy samsung m hardware fault",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 538,
+        "text": "great product best bu",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 539,
+        "text": "awesome excellent",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 540,
+        "text": "perfect product awesome productsoftware fast smooth experience",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 26,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 541,
+        "text": "highly recommended value money",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 542,
+        "text": "super excellent performance good satisfied camera performance poor battery performance",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 543,
+        "text": "excellent awesome go",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 544,
+        "text": "classy product useful",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 545,
+        "text": "fabulous best phone",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 546,
+        "text": "awesome awesome value money love galaxy",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 27,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 547,
+        "text": "valueformoney still progress",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 548,
+        "text": "wow really like performance design fe camera speaker display update ai feature also impressive",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 549,
+        "text": "great product good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 550,
+        "text": "best market perfect",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 551,
+        "text": "classy product ui camera build battery everything top notch worth value",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 552,
+        "text": "terrific purchase best",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 553,
+        "text": "worth every penny awesome",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 554,
+        "text": "highly recommended fine",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 555,
+        "text": "nice product samsung provide snapdragon processor fe edition like fe much better",
+        "rating": 3,
+        "sentiment_label": "neutral",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 556,
+        "text": "good quality product good",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 557,
+        "text": "terrible product heat problem",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 558,
+        "text": "brilliant gud performance",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 559,
+        "text": "moderate camera clarity bad",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 560,
+        "text": "unsatisfactory hate flipkart ordered phone k hour price got reduced k dont like think flipkart accessible big billion day remaining day avoid using",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 5,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 561,
+        "text": "utterly disappointed issue battery back every min battery drain",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 3,
+        "days_ago": 28,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 562,
+        "text": "perfect product nice pro",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 563,
+        "text": "best market killer one nice ui",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 564,
+        "text": "fabulous worth cost",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 565,
+        "text": "good choice product good fantastic",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 566,
+        "text": "valueformoney good product",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 567,
+        "text": "okay network issue time tuch working",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 568,
+        "text": "great product cool",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 569,
+        "text": "worth every penny love",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 570,
+        "text": "brilliant good",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 571,
+        "text": "terrific wan na beat iphone grab",
+        "rating": 5,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 572,
+        "text": "delightful good phone excellent camera nice display battery performance decent",
+        "rating": 4,
+        "sentiment_label": "positive",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 573,
+        "text": "meet expectation worst price",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 29,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 574,
+        "text": "utterly disappointed deserve price",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 575,
+        "text": "could way better phone get hot taking photo",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 1,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 576,
+        "text": "expected better product working properly sticker",
+        "rating": 2,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 0,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 577,
+        "text": "worst experience ever dont like model samsung price range product upsetting battery drain hr description said last day fool purchase product",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    },
+    {
+        "review_no": 578,
+        "text": "terrible product battery drain fast",
+        "rating": 1,
+        "sentiment_label": "negative",
+        "verified_purchase": 1,
+        "helpful_votes": 2,
+        "days_ago": 30,
+        "platform": "Flipkart"
+    }
+]
